@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Pro Speaking Coach",
+  "description": "A premium IELTS Speaking preparation tool powered by Gemini. Practice Part 1, 2, and 3 with dynamic questions, Band 8.0 model answers, and detailed vocabulary analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
